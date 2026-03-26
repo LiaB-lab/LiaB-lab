@@ -1,7 +1,7 @@
 # Lia Buchbinder
 
 PhD in Mathematics at Washington State University  
-Working on geometric measure theory, topology, and geometric data analysis  
+Geometric Measure Theory & Topology | Geometric Data Analysis 
 
 ## Current Work
 - Separation of gravitational wave signals from glitches  
