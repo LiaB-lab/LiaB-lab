@@ -1,16 +1,16 @@
-## Hi there 👋
+# Lia Buchbinder
 
-<!--
-**LiaB-lab/LiaB-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD in Mathematics at Washington State University  
+Working on geometric measure theory, topology, and geometric data analysis  
 
-Here are some ideas to get you started:
+## Current Work
+- Separation of gravitational wave signals from glitches  
+- Convex hull-based geometric method (~99% accuracy)  
+- High-dimensional data analysis  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research
+- Minimal swept volume under null homotopies  
+- Linear-time algorithm for immersed spheres  
+
+## Tools
+Python, NumPy, SciPy, UMAP, PCA, MATLAB
